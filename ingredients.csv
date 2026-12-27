@@ -1,0 +1,41 @@
+ingredient_id,ingredient_name,unit,estimated_unit_cost_inr,simulated_data,restaurant_name
+I001,Rice,kg,68,True,Hotel South Spicy
+I002,Chicken,kg,260,True,Hotel South Spicy
+I003,Mutton,kg,620,True,Hotel South Spicy
+I004,Egg,piece,7,True,Hotel South Spicy
+I005,Onion,kg,38,True,Hotel South Spicy
+I006,Tomato,kg,42,True,Hotel South Spicy
+I007,Potato,kg,32,True,Hotel South Spicy
+I008,Wheat Flour,kg,48,True,Hotel South Spicy
+I009,Maida,kg,44,True,Hotel South Spicy
+I010,Oil,litre,145,True,Hotel South Spicy
+I011,Paneer,kg,320,True,Hotel South Spicy
+I012,Milk,litre,58,True,Hotel South Spicy
+I013,Curd,kg,75,True,Hotel South Spicy
+I014,Coconut,piece,35,True,Hotel South Spicy
+I015,Urad Dal,kg,130,True,Hotel South Spicy
+I016,Toor Dal,kg,155,True,Hotel South Spicy
+I017,Chilli,kg,180,True,Hotel South Spicy
+I018,Ginger Garlic Paste,kg,150,True,Hotel South Spicy
+I019,Capsicum,kg,65,True,Hotel South Spicy
+I020,Carrot,kg,55,True,Hotel South Spicy
+I021,Cabbage,kg,35,True,Hotel South Spicy
+I022,Noodles,kg,95,True,Hotel South Spicy
+I023,Fish,kg,360,True,Hotel South Spicy
+I024,Prawn,kg,520,True,Hotel South Spicy
+I025,Lemon,piece,5,True,Hotel South Spicy
+I026,Sugar,kg,48,True,Hotel South Spicy
+I027,Tea Powder,kg,420,True,Hotel South Spicy
+I028,Coffee Powder,kg,650,True,Hotel South Spicy
+I029,Bread Bun,piece,12,True,Hotel South Spicy
+I030,Potato Fries,kg,125,True,Hotel South Spicy
+I031,Spices Mix,kg,380,True,Hotel South Spicy
+I032,Butter,kg,520,True,Hotel South Spicy
+I033,Cheese,kg,390,True,Hotel South Spicy
+I034,Kuboos,piece,8,True,Hotel South Spicy
+I035,Ice Cream Mix,litre,180,True,Hotel South Spicy
+I036,Chocolate Brownie Base,kg,220,True,Hotel South Spicy
+I037,Lettuce,kg,140,True,Hotel South Spicy
+I038,Chicken Sausage,kg,280,True,Hotel South Spicy
+I039,Basmati Rice,kg,105,True,Hotel South Spicy
+I040,Fresh Herbs,kg,110,True,Hotel South Spicy

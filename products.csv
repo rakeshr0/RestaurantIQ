@@ -1,0 +1,41 @@
+product_id,product_name,category,menu_period,selling_price_inr,estimated_food_cost_inr,simulated_data,restaurant_name
+P001,Idli (2 pcs),South Indian,Breakfast,45,14,True,Hotel South Spicy
+P002,Plain Dosa,South Indian,Breakfast,65,22,True,Hotel South Spicy
+P003,Masala Dosa,South Indian,Breakfast,95,36,True,Hotel South Spicy
+P004,Pongal,South Indian,Breakfast,70,25,True,Hotel South Spicy
+P005,Poori (2 pcs),South Indian,Breakfast,75,29,True,Hotel South Spicy
+P006,Veg Meals,South Indian,Lunch,150,62,True,Hotel South Spicy
+P007,Chicken Biryani,Biryani,Lunch/Dinner,220,128,True,Hotel South Spicy
+P008,Mutton Biryani,Biryani,Lunch/Dinner,290,174,True,Hotel South Spicy
+P009,Egg Biryani,Biryani,Lunch/Dinner,170,91,True,Hotel South Spicy
+P010,Veg Biryani,Biryani,Lunch/Dinner,160,78,True,Hotel South Spicy
+P011,Chicken Fried Rice,Chinese,Lunch/Dinner,190,96,True,Hotel South Spicy
+P012,Veg Fried Rice,Chinese,Lunch/Dinner,150,67,True,Hotel South Spicy
+P013,Egg Fried Rice,Chinese,Lunch/Dinner,170,82,True,Hotel South Spicy
+P014,Chicken Noodles,Chinese,Lunch/Dinner,190,98,True,Hotel South Spicy
+P015,Veg Noodles,Chinese,Lunch/Dinner,150,69,True,Hotel South Spicy
+P016,Chicken 65,Starters,Anytime,180,102,True,Hotel South Spicy
+P017,Paneer 65,Starters,Anytime,170,88,True,Hotel South Spicy
+P018,Gobi Manchurian,Starters,Anytime,150,72,True,Hotel South Spicy
+P019,Chilli Chicken,Starters,Anytime,210,119,True,Hotel South Spicy
+P020,Butter Chicken,North Indian,Lunch/Dinner,240,132,True,Hotel South Spicy
+P021,Paneer Butter Masala,North Indian,Lunch/Dinner,210,104,True,Hotel South Spicy
+P022,Dal Tadka,North Indian,Lunch/Dinner,160,67,True,Hotel South Spicy
+P023,Butter Naan,North Indian,Lunch/Dinner,45,18,True,Hotel South Spicy
+P024,Garlic Naan,North Indian,Lunch/Dinner,60,25,True,Hotel South Spicy
+P025,Chicken Kebab,Grill,Dinner,230,126,True,Hotel South Spicy
+P026,Tandoori Chicken (Half),Grill,Dinner,320,185,True,Hotel South Spicy
+P027,Fish Fry,Seafood,Lunch/Dinner,240,145,True,Hotel South Spicy
+P028,Prawn Masala,Seafood,Lunch/Dinner,280,168,True,Hotel South Spicy
+P029,Chicken Shawarma,Arabian,Anytime,150,77,True,Hotel South Spicy
+P030,Kuboos,Arabian,Anytime,25,8,True,Hotel South Spicy
+P031,Veg Burger,Fast Food,Anytime,120,58,True,Hotel South Spicy
+P032,Chicken Burger,Fast Food,Anytime,160,83,True,Hotel South Spicy
+P033,French Fries,Fast Food,Anytime,110,42,True,Hotel South Spicy
+P034,Fresh Lime Soda,Beverages,Anytime,70,19,True,Hotel South Spicy
+P035,Tea,Beverages,Anytime,25,7,True,Hotel South Spicy
+P036,Coffee,Beverages,Anytime,35,10,True,Hotel South Spicy
+P037,Water Bottle,Beverages,Anytime,20,11,True,Hotel South Spicy
+P038,Brownie,Dessert,Anytime,90,39,True,Hotel South Spicy
+P039,Fruit Salad,Dessert,Anytime,100,48,True,Hotel South Spicy
+P040,Ice Cream,Dessert,Anytime,70,29,True,Hotel South Spicy
